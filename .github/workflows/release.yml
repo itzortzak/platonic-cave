@@ -1,0 +1,97 @@
+name: Validate and publish release
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - README.md
+      - .github/workflows/release.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: platonic-cave-release
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check inline JavaScript syntax
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const vm = require('node:vm');
+          const html = fs.readFileSync('index.html','utf8');
+          const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+          if (scripts.length < 2) throw Error('Missing scripts');
+          for (const [i, script] of scripts.entries()) new vm.Script(script[1], {filename:'inline-'+i+'.js'});
+          const ids = [...html.matchAll(/id="([^"]+)"/g)].map(m=>m[1]);
+          if (ids.length !== new Set(ids).size) throw Error('Duplicate IDs');
+          for (const feature of ['quizLevel13','tour12','vision12','art12','loki12','quiz12']) {
+            if (!ids.includes(feature)) throw Error('Missing '+feature);
+          }
+          if (!html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v1.3')) throw Error('Unexpected version');
+          console.log('HTML and JavaScript static checks passed');
+          NODE
+      - name: Install browser for smoke test
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Test three assessment levels and guided tour
+        run: |
+          node <<'NODE'
+          const {chromium} = require('playwright');
+          const path = require('node:path');
+          const {pathToFileURL} = require('node:url');
+          (async()=>{
+            const browser = await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+            try {
+              const page = await browser.newPage({viewport:{width:1280,height:800}, reducedMotion:'reduce'});
+              const errors = [];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(pathToFileURL(path.resolve('index.html')).href);
+              await page.locator('#quizLevel13').waitFor();
+              for(const level of ['basic','middle','advanced']){
+                await page.selectOption('#quizLevel13',level);
+                await page.click('#quizStart12');
+                for(let i=0;i<10;i++){
+                  await page.locator('#quizChoices12 button').first().click();
+                  await page.click('#quizSubmit12');
+                }
+                if(await page.locator('#quizReview12 li').count()!==10) throw Error('Incomplete review: '+level);
+              }
+              await page.click('#tour12');
+              if(!(await page.locator('#stop12').isEnabled()))throw Error('Tour did not start');
+              await page.click('#stop12');
+              await page.click('#visionNext12');
+              if(!(await page.locator('#visionText12').textContent()).includes('Είδωλα'))throw Error('Vision progression failed');
+              if(errors.length)throw Error(errors.join('\n'));
+              console.log('Browser smoke tests passed');
+            } finally {await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          NODE
+  release:
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Publish immutable release versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # v1.2 refers to the previously published code and README, not to main today.
+          if ! gh release view v1.2 >/dev/null 2>&1; then
+            gh release create v1.2 --target 181be46fc46327cee4912fcaa7cf49240c853202 --title 'Plato’s Cave 3D – v1.2' --notes 'Guided tour, visual adaptation, echo, art gallery, Loki and ten-question assessment.'
+          fi
+          if ! gh release view v1.3 >/dev/null 2>&1; then
+            gh release create v1.3 --target "${GITHUB_SHA}" --title 'Plato’s Cave 3D – v1.3' --notes 'Three assessment levels, 30 questions, refined lighting and human figures. Browser smoke tests and static checks passed.'
+          fi
