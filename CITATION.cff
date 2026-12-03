@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the specific archived release."
+type: software
+title: "Το σπήλαιο του Πλάτωνα — Plato’s Cave 3D"
+authors:
+  - family-names: "Tzortzakakis"
+    given-names: "Ioannis"
+abstract: "Interactive educational representation of Plato's allegory of the cave, with textual interpretation, comparative visual culture activities and assessment."
+repository-code: "https://github.com/itzortzak/platonic-cave"
+keywords:
+  - "Plato"
+  - "classical reception"
+  - "philosophy education"
+  - "visual culture"
