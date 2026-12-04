@@ -6,6 +6,8 @@ on:
       - index.html
       - README.md
       - museum.html
+      - tests/**
+      - RELEASE_NOTES.md
       - .github/workflows/release.yml
   workflow_dispatch:
 permissions:
@@ -35,7 +37,7 @@ jobs:
           for (const feature of ['quizLevel13','tour12','vision12','art12','loki12','quiz12']) {
             if (!ids.includes(feature)) throw Error('Missing '+feature);
           }
-          if (!html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v1.3')) throw Error('Unexpected version');
+          if (!html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v1.4.1')) throw Error('Unexpected version');
           console.log('HTML and JavaScript static checks passed');
           NODE
       - name: Install browser for smoke test
@@ -75,6 +77,8 @@ jobs:
             } finally {await browser.close()}
           })().catch(e=>{console.error(e);process.exit(1)});
           NODE
+      - name: Check iconography in WebGL and Canvas
+        run: node tests/iconography.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
@@ -137,4 +141,7 @@ jobs:
           fi
           if ! gh release view v1.3 >/dev/null 2>&1; then
             gh release create v1.3 --target "${GITHUB_SHA}" --title 'Plato’s Cave 3D – v1.3' --notes 'Three assessment levels, 30 questions, refined lighting and human figures. Browser smoke tests and static checks passed.'
+          fi
+          if ! gh release view v1.4.1 >/dev/null 2>&1; then
+            gh release create v1.4.1 --target "${GITHUB_SHA}" --title 'Plato’s Cave 3D – v1.4.1' --notes-file RELEASE_NOTES.md
           fi
