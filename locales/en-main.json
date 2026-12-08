@@ -67,7 +67,7 @@
   "Διδακτικές οδηγίες · 45 λεπτά": "Teaching guide · 45 minutes",
   "Στάδια διερεύνησης": "Exploration stages",
   "Τρισδιάστατο σπήλαιο": "3D cave",
-  "Οπτική δεσμώτη": "Prisoner's view",
+  "Οπτική δεσμώτη": "Prisoner view",
   "Σταθερό βλέμμα": "Fixed gaze",
   "Παρατήρησε τις σκιές στον απέναντι τοίχο.": "Observe the shadows on the facing wall.",
   "Η συσκευή δεν υποστηρίζει τη σχεδίαση γραφικών. Οι διδακτικές ενότητες και οι ερωτήσεις παραμένουν διαθέσιμες.": "This device does not support graphics rendering. The learning units and questions remain available.",
@@ -245,5 +245,7 @@
   "Για κάθε έργο καταγράψτε μία αναφορά στο πρωτότυπο, μία εικαστική επιλογή και μία τεκμηριωμένη ερμηνευτική υπόθεση.": "For each work record one reference to the original text, one artistic choice and one evidenced interpretative hypothesis.",
   "Οι συγκρίσεις αφορούν εννοιολογικές αναλογίες και αποκλίσεις, όχι αποδεδειγμένη άμεση πλατωνική επίδραση.": "Comparisons concern conceptual analogies and differences, not proven direct Platonic influence.",
   "Δεν απαιτείται λογαριασμός. Οι απαντήσεις μένουν προσωρινά στη σελίδα. Δεν ενσωματώνονται επεισόδια ή στιγμιότυπα.": "No account is required. Responses remain temporarily on the page. Episodes and stills are not embedded.",
-  "Επίλεξε επίπεδο δυσκολίας. Κάθε επίπεδο περιλαμβάνει δέκα ερωτήσεις με τυχαία σειρά ερωτήσεων και επιλογών. Στο τέλος εμφανίζονται η βαθμολογία, οι απαντήσεις σου, οι ορθές απαντήσεις και επεξηγήσεις.": "Choose a difficulty level. Each contains ten questions with randomised question and option order. At the end you can see your score, choices, correct answers and explanations."
+  "Επίλεξε επίπεδο δυσκολίας. Κάθε επίπεδο περιλαμβάνει δέκα ερωτήσεις με τυχαία σειρά ερωτήσεων και επιλογών. Στο τέλος εμφανίζονται η βαθμολογία, οι απαντήσεις σου, οι ορθές απαντήσεις και επεξηγήσεις.": "Choose a difficulty level. Each contains ten questions with randomised question and option order. At the end you can see your score, choices, correct answers and explanations.",
+  "ΣΤΑΔΙΟ": "STAGE",
+  "Φωτιά: σβηστή": "Fire: off"
 }
