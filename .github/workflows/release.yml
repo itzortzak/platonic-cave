@@ -89,6 +89,8 @@ jobs:
         run: node tests/performance.cjs
       - name: Classroom presentation and tour regression
         run: node tests/classroom.cjs
+      - name: Philological passage and scene linking regression
+        run: node tests/philology.cjs
       - name: Cross-browser accessibility and responsive regression
         run: node tests/accessibility.cjs
       - name: Test digital museum
