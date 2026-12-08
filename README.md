@@ -5,8 +5,8 @@
 ## v1.5.0-dev.9 — Αγγλόφωνη πρόσβαση και τεκμηρίωση
 
 - [English 3D application](en/index.html): English stage descriptions, assessment, passage commentary, vision and comparative activities; ancient Greek excerpts unchanged.
-- [English interactive museum](en/museum.html): translated records, filters, comparison and export. [English worksheets guide](en/worksheets.html) is a condensed companion; the complete interactive worksheets remain Greek.
-- [Research documentation](RESEARCH.md) · [English README](README.en.md). The English main page is generated from `index.html` with `node scripts/build-en.cjs`; after source edits, review the translation map and regenerate. Language navigation opens a new page; export responses first.
+- [English interactive museum](en/museum.html) and [English interactive worksheets](en/worksheets.html): translated records, filters, comparison, exports, worksheets, suggested approaches and rubric.
+- [Research documentation](RESEARCH.md) · [English README](README.en.md). All three English pages are generated from their Greek sources with `node scripts/build-en.cjs`; after source edits, review the translation map and regenerate. Language navigation opens a new page; export responses first.
 
 ## v1.5.0-dev.8 — Φύλλα εργασίας και αξιολόγηση
 
