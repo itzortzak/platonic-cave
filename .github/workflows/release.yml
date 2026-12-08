@@ -46,8 +46,8 @@ jobs:
           NODE
       - name: Install browser for smoke test
         run: |
-          npm install --no-save --no-package-lock playwright
-          npx playwright install --with-deps chromium
+          npm install --no-save --no-package-lock playwright axe-core
+          npx playwright install --with-deps chromium firefox webkit
       - name: Test three assessment levels and guided tour
         run: |
           node <<'NODE'
@@ -87,6 +87,8 @@ jobs:
         run: node tests/navigation.cjs
       - name: Check renderer caching and visibility regression
         run: node tests/performance.cjs
+      - name: Cross-browser accessibility and responsive regression
+        run: node tests/accessibility.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
