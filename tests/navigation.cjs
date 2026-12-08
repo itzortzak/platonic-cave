@@ -1,0 +1,56 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const {pathToFileURL}=require('node:url');
+const path=require('node:path');
+(async()=>{
+ const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+ try{
+  const page=await browser.newPage({viewport:{width:1280,height:800},reducedMotion:'reduce'});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(pathToFileURL(path.resolve('index.html')).href);
+  assert.equal(await page.locator('#motion').getAttribute('aria-pressed'),'false');
+  assert.match(await page.locator('header .badge').textContent(),/v1\.5\.0/);
+  assert.match(await page.locator('.app-citation').textContent(),/1\.5\.0/);
+  await page.click('#free');
+  assert.equal(await page.locator('#free').getAttribute('aria-pressed'),'true');
+  await page.evaluate(()=>{document.activeElement.blur();window.scrollTo(0,0)});
+  assert.equal(await page.evaluate(()=>document.activeElement===document.body),true);
+  const consumed=await page.evaluate(()=>!window.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowDown',cancelable:true,bubbles:true})));
+  assert.equal(consumed,false,'body must not capture arrow keys');
+  await page.locator('#c').focus();
+  await page.keyboard.down('ArrowUp');
+  assert.equal(await page.evaluate(()=>keys.w),true);
+  await page.locator('#free').focus();
+  assert.equal(await page.evaluate(()=>!!keys.w),false,'blur must clear movement');
+  await page.keyboard.up('ArrowUp');
+  await page.locator('#c').focus();
+  assert.equal(await page.evaluate(()=>{const e=new KeyboardEvent('keydown',{key:'ς',code:'KeyW',cancelable:true,bubbles:true});return !document.activeElement.dispatchEvent(e)}),true);
+  assert.equal(await page.evaluate(()=>keys.w),true);
+  await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
+  assert.equal(await page.evaluate(()=>!!keys.w),false);
+  await page.click('#overview');
+  assert.equal(await page.locator('#overview').getAttribute('aria-pressed'),'true');
+  await page.locator('#steps button').nth(3).click();
+  assert.equal(await page.locator('#steps button[aria-current="step"]').count(),1);
+  assert.match(await page.locator('#heading').textContent(),/^4\./);
+  await page.click('#prev');assert.match(await page.locator('#heading').textContent(),/^3\./);
+  await page.click('#next');assert.match(await page.locator('#heading').textContent(),/^4\./);
+  // Deterministic failure of native fullscreen; CSS fallback must remain operable.
+  await page.evaluate(()=>{document.getElementById('scene').requestFullscreen=()=>Promise.reject(new Error('Denied'))});
+  await page.click('#fullscreen');
+  await page.waitForFunction(()=>document.querySelector('#scene.expanded'));
+  assert.equal(await page.locator('#fullscreen').getAttribute('aria-pressed'),'true');
+  assert.equal(await page.locator('#reset').isVisible(),true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#scene.expanded').count(),0);
+  assert.equal(await page.locator('#fullscreen').getAttribute('aria-pressed'),'false');
+  assert.equal(await page.evaluate(()=>document.activeElement.id),'fullscreen');
+  await page.click('#fullscreen');await page.waitForFunction(()=>document.querySelector('#scene.expanded'));
+  await page.click('#fullscreen');assert.equal(await page.locator('#scene.expanded').count(),0);
+  await page.click('#motion');assert.equal(await page.locator('#motion').getAttribute('aria-pressed'),'true');
+  await page.setViewportSize({width:390,height:844});
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);
+  console.log('Keyboard focus, Greek layout, blur, navigation, fullscreen fallback, reduced motion and metadata passed');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

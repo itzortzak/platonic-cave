@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+const {pathToFileURL}=require('node:url');
+const path=require('node:path');
+(async()=>{const browser=await chromium.launch({headless:true});try{
+ const page=await browser.newPage({acceptDownloads:true,viewport:{width:1280,height:800}});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('https://**/*',r=>r.abort());await page.goto(pathToFileURL(path.resolve('museum.html')).href);
+ assert.equal(await page.locator('.exhibit:visible').count(),11);
+ assert.equal(await page.locator('.exhibit[data-year][data-medium][data-rights][data-institution]').count(),11);
+ assert.equal(await page.locator('.exhibit[data-rights=source] img').count(),0);
+ await page.selectOption('#mediumFilter','film');assert.equal(await page.locator('.exhibit:visible').count(),2);
+ await page.selectOption('#relation','direct');assert.equal(await page.locator('.exhibit:visible').count(),1);assert(await page.locator('#conformist').isVisible());
+ await page.click('#reset');await page.selectOption('#rightsFilter','open');assert.equal(await page.locator('.exhibit:visible').count(),2);
+ await page.click('#reset');await page.selectOption('#sortFilter','desc');assert.equal(await page.locator('.exhibit').first().getAttribute('id'),'loki');
+ await page.fill('#search','2019.109.22');assert(await page.locator('#citron').isVisible());assert.equal(await page.locator('.exhibit:visible').count(),1);
+ const pending=page.waitForEvent('download');await page.click('#exportCatalog');const download=await pending;assert.equal(download.suggestedFilename(),'platonic-cave-catalog.json');const data=JSON.parse(await fs.readFile(await download.path(),'utf8'));assert.equal(data.records.length,1);assert.equal(data.records[0].accession,'2019.109.22');assert.equal(data.records[0].reception,'direct');assert.match(data.records[0].sources[0],/nga.gov/);
+ await page.click('#reset');await page.check('#citron .pick');await page.check('#kelley .pick');assert.equal(await page.locator('#compareGrid > div').count(),2);assert.equal(await page.locator('#compareGrid a').count(),2);assert.match(await page.locator('#compareGrid').textContent(),/387.1999/);
+ await page.setViewportSize({width:320,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);console.log('Eleven records, source-only rights, sorting, filters, comparison, JSON export and narrow reflow passed');
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});

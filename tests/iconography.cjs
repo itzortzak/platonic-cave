@@ -11,7 +11,7 @@ const {pathToFileURL}=require('node:url');
   if(fallback)await page.addInitScript(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...a){return t==='webgl'?null:original.call(this,t,...a)}});
   await page.goto(process.env.APP_URL||pathToFileURL(path.resolve('index.html')).href);
   assert.equal(await page.evaluate(()=>!!gl),!fallback);
-  await page.click('#motion');
+  if(await page.locator('#motion').getAttribute('aria-pressed')==='true')await page.click('#motion');
   for(let i=0;i<6;i++){
    await page.locator('#steps button').nth(i).click();await page.waitForTimeout(250);
    assert.match(await page.locator('#heading').textContent(),new RegExp(`^${i+1}\\.`));

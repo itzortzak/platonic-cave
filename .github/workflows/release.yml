@@ -6,9 +6,18 @@ on:
       - index.html
       - README.md
       - museum.html
+      - worksheets.html
+      - en/**
+      - locales/**
+      - scripts/**
+      - RESEARCH.md
+      - README.en.md
+      - CITATION.cff
       - tests/**
       - RELEASE_NOTES.md
       - .github/workflows/release.yml
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,13 +46,17 @@ jobs:
           for (const feature of ['quizLevel13','tour12','vision12','art12','loki12','quiz12']) {
             if (!ids.includes(feature)) throw Error('Missing '+feature);
           }
-          if (!html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v1.4.1')) throw Error('Unexpected version');
+          const citation = fs.readFileSync('CITATION.cff','utf8');
+          const version = citation.match(/^version: "([^"]+)"/m)?.[1];
+          if (!version || !html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v'+version)) throw Error('Inconsistent version');
           console.log('HTML and JavaScript static checks passed');
           NODE
+      - name: Check release metadata and internal links
+        run: node tests/release.cjs
       - name: Install browser for smoke test
         run: |
-          npm install --no-save --no-package-lock playwright
-          npx playwright install --with-deps chromium
+          npm install --no-save --no-package-lock playwright axe-core
+          npx playwright install --with-deps chromium firefox webkit
       - name: Test three assessment levels and guided tour
         run: |
           node <<'NODE'
@@ -79,6 +92,24 @@ jobs:
           NODE
       - name: Check iconography in WebGL and Canvas
         run: node tests/iconography.cjs
+      - name: Check navigation and input regression
+        run: node tests/navigation.cjs
+      - name: Check renderer caching and visibility regression
+        run: node tests/performance.cjs
+      - name: Classroom presentation and tour regression
+        run: node tests/classroom.cjs
+      - name: Philological passage and scene linking regression
+        run: node tests/philology.cjs
+      - name: Cross-browser accessibility and responsive regression
+        run: node tests/accessibility.cjs
+      - name: Museum catalog metadata and export regression
+        run: node tests/museum-catalog.cjs
+      - name: Worksheet and assessment export regression
+        run: node tests/worksheets.cjs
+      - name: English generation and language regression
+        run: |
+          node scripts/build-en.cjs --check
+          node tests/language.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
@@ -97,14 +128,14 @@ jobs:
               page.on('pageerror',e=>errors.push(e.message));
               await page.route('https://**/*',r=>r.abort());
               await page.goto(pathToFileURL(path.resolve('museum.html')).href);
-              if(await page.locator('.exhibit:visible').count()!==7)throw Error('Expected seven exhibits');
+              if(await page.locator('.exhibit:visible').count()!==11)throw Error('Expected eleven exhibits');
               await page.click('.rooms button[data-room="modern"]');
-              if(await page.locator('.exhibit:visible').count()!==3)throw Error('Room filter');
+              if(await page.locator('.exhibit:visible').count()!==5)throw Error('Room filter');
               await page.click('#reset');
               await page.selectOption('#relation','analogy');
-              if(await page.locator('.exhibit:visible').count()!==2)throw Error('Evidence filter');
+              if(await page.locator('.exhibit:visible').count()!==3)throw Error('Evidence filter');
               await page.click('#reset');
-              await page.fill('#search','motherwell');
+              await page.fill('#search','1999.1.1');
               if(await page.locator('.exhibit:visible').count()!==1)throw Error('Search');
               await page.click('#reset');
               await page.check('#saenredam .pick');
@@ -122,6 +153,7 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           NODE
   release:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
@@ -130,18 +162,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Publish immutable release versions
+      - name: Publish validated v1.5.0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          # v1.2 refers to the previously published code and README, not to main today.
-          if ! gh release view v1.2 >/dev/null 2>&1; then
-            gh release create v1.2 --target 181be46fc46327cee4912fcaa7cf49240c853202 --title 'Plato’s Cave 3D – v1.2' --notes 'Guided tour, visual adaptation, echo, art gallery, Loki and ten-question assessment.'
+          VERSION=$(sed -n 's/^version: "\([^"]*\)"/\1/p' CITATION.cff)
+          if [ "$VERSION" != "1.5.0" ]; then
+            echo "No release configured for $VERSION"; exit 0
           fi
-          if ! gh release view v1.3 >/dev/null 2>&1; then
-            gh release create v1.3 --target "${GITHUB_SHA}" --title 'Plato’s Cave 3D – v1.3' --notes 'Three assessment levels, 30 questions, refined lighting and human figures. Browser smoke tests and static checks passed.'
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG already exists; preserve the published archive"
+            exit 0
           fi
-          if ! gh release view v1.4.1 >/dev/null 2>&1; then
-            gh release create v1.4.1 --target "${GITHUB_SHA}" --title 'Plato’s Cave 3D – v1.4.1' --notes-file RELEASE_NOTES.md
+          if git rev-parse --verify "refs/tags/$TAG" >/dev/null 2>&1; then
+            test "$(git rev-list -n 1 "$TAG")" = "$GITHUB_SHA"
           fi
+          awk '/^---$/{exit}{print}' RELEASE_NOTES.md > /tmp/platonic-cave-release.md
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "Plato’s Cave 3D – $TAG" --notes-file /tmp/platonic-cave-release.md --latest
