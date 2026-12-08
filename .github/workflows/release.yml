@@ -120,7 +120,7 @@ jobs:
               await page.selectOption('#relation','analogy');
               if(await page.locator('.exhibit:visible').count()!==3)throw Error('Evidence filter');
               await page.click('#reset');
-              await page.fill('#search','motherwell');
+              await page.fill('#search','1999.1.1');
               if(await page.locator('.exhibit:visible').count()!==1)throw Error('Search');
               await page.click('#reset');
               await page.check('#saenredam .pick');

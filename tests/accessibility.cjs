@@ -31,7 +31,7 @@ const url=name=>pathToFileURL(path.resolve(name)).href;
    await page.locator('#quizChoices12 button').first().click();await page.click('#quizSubmit12');assert(await page.locator('#quizQuestion12').evaluate(el=>el===document.activeElement));
    await scan('cave');
    await page.goto(url('museum.html'));await reflow('museum');await page.setViewportSize({width:390,height:844});
-   await page.fill('#search','motherwell');assert.equal(await page.locator('.exhibit:visible').count(),1);await page.click('#reset');
+   await page.fill('#search','1999.1.1');assert.equal(await page.locator('.exhibit:visible').count(),1);await page.click('#reset');
    await page.check('#saenredam .pick');await page.check('#gillray .pick');assert.equal(await page.locator('#compareGrid > div').count(),2);await page.click('#clearCompare');
    await page.waitForFunction(()=>[...document.querySelectorAll('figure img')].filter(i=>i.complete&&!i.naturalWidth).every(i=>i.hidden&&i.closest('a').hidden));
    await scan('museum');
