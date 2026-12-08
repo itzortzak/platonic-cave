@@ -93,6 +93,8 @@ jobs:
         run: node tests/philology.cjs
       - name: Cross-browser accessibility and responsive regression
         run: node tests/accessibility.cjs
+      - name: Museum catalog metadata and export regression
+        run: node tests/museum-catalog.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
@@ -111,12 +113,12 @@ jobs:
               page.on('pageerror',e=>errors.push(e.message));
               await page.route('https://**/*',r=>r.abort());
               await page.goto(pathToFileURL(path.resolve('museum.html')).href);
-              if(await page.locator('.exhibit:visible').count()!==7)throw Error('Expected seven exhibits');
+              if(await page.locator('.exhibit:visible').count()!==11)throw Error('Expected eleven exhibits');
               await page.click('.rooms button[data-room="modern"]');
-              if(await page.locator('.exhibit:visible').count()!==3)throw Error('Room filter');
+              if(await page.locator('.exhibit:visible').count()!==5)throw Error('Room filter');
               await page.click('#reset');
               await page.selectOption('#relation','analogy');
-              if(await page.locator('.exhibit:visible').count()!==2)throw Error('Evidence filter');
+              if(await page.locator('.exhibit:visible').count()!==3)throw Error('Evidence filter');
               await page.click('#reset');
               await page.fill('#search','motherwell');
               if(await page.locator('.exhibit:visible').count()!==1)throw Error('Search');
