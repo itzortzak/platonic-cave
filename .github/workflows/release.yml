@@ -9,6 +9,8 @@ on:
       - tests/**
       - RELEASE_NOTES.md
       - .github/workflows/release.yml
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,7 +39,9 @@ jobs:
           for (const feature of ['quizLevel13','tour12','vision12','art12','loki12','quiz12']) {
             if (!ids.includes(feature)) throw Error('Missing '+feature);
           }
-          if (!html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v1.4.1')) throw Error('Unexpected version');
+          const citation = fs.readFileSync('CITATION.cff','utf8');
+          const version = citation.match(/^version: "([^"]+)"/m)?.[1];
+          if (!version || !html.includes('ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΦΑΡΜΟΓΗ · v'+version)) throw Error('Inconsistent version');
           console.log('HTML and JavaScript static checks passed');
           NODE
       - name: Install browser for smoke test
@@ -79,6 +83,8 @@ jobs:
           NODE
       - name: Check iconography in WebGL and Canvas
         run: node tests/iconography.cjs
+      - name: Check navigation and input regression
+        run: node tests/navigation.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
@@ -122,6 +128,7 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           NODE
   release:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
