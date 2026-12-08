@@ -1,0 +1,33 @@
+# Research documentation / Επιστημονική τεκμηρίωση
+
+## Scope and method
+
+The application interprets Plato's cave allegory through a schematic spatial model, philological commentary and an explicitly selective history of visual reception. Spatial relationships are checked against the Greek text (Republic 514a–515b); interpretation of visual adjustment, education and return follows 516a–521b. Stephanus references identify passages independently of edition. The application provides its own teaching translations, not quotations from a published English translation. No precise architectural dimensions are given by Plato. Geometry, colours, trees and water are interpretative choices. The visible sun is not literally the Form of the Good.
+
+Το μοντέλο αποτελεί σχηματική διδακτική ανασύνθεση. Οι χωρικές σχέσεις ελέγχονται με βάση την Πολιτεία 514a–515b και η ερμηνεία των βαθμίδων θέασης, της παιδείας και της επιστροφής με βάση 516a–521b. Οι αποδόσεις είναι διδακτικές και η αρίθμηση Stephanus διατηρείται. Η μορφολογική αναλογία δεν συνιστά απόδειξη άμεσης επίδρασης.
+
+## Primary sources / Πρωτογενείς πηγές
+
+- Plato. Republic VII, 514a–518d. Centre for the Greek Language. https://www.greek-language.gr/digitalResources/ancient_greek/anthology/literature/browse.html?text_id=319
+- Plato. Republic VII, 517a–519b. Centre for the Greek Language. https://www.greek-language.gr/greekLang/ancient_greek/tools/corpora/anthology/content.html?t=531
+- Plato. Republic VII, 519b–521b. Centre for the Greek Language. https://www.greek-language.gr/greekLang/ancient_greek/tools/corpora/anthology/content.html?t=532
+
+## Reception catalogue / Κατάλογος πρόσληψης
+
+Institutional records and rights notes are provided per object in [the Greek catalogue](museum.html). An English overview is [available here](en/museum.html). Explicit references (titles, inscriptions, institutional descriptions or dialogue) are distinguished from comparative interpretations. The collection is not a claim of continuous transmission or an exhaustive corpus. See [the iconography audit](ICONOGRAPHY_AUDIT.md) for the existing spatial model's textual basis. External image availability and licences should be checked before reuse.
+
+## Educational method / Διδακτική μέθοδος
+
+Six exploration stages, thirteen textual links, five visual adjustment diagrams, classroom controls, closed-response assessment and four open-response worksheets support close reading, observation, evidence-based interpretation and formative feedback. The rubric is an indicative teaching tool, not an official grading scheme. No empirical classroom effectiveness claim is made. Automated accessibility tests do not constitute WCAG certification.
+
+## Bibliography / Βιβλιογραφία
+
+Hardwick, L. (2003). *Reception studies*. Oxford University Press.
+
+Forde, S. (2019). Using classical reception to develop students’ engagement with classical literature in translation. *Journal of Classics Teaching, 20*(39), 14–23. https://doi.org/10.1017/S2058631019000035
+
+These references are carried forward from the existing museum documentation. Further bibliographic expansion and verification of individual catalogue links remain scholarly editorial work.
+
+## Version and citation
+
+Consult [CITATION.cff](CITATION.cff) and [the release archive](https://github.com/itzortzak/platonic-cave/releases). DOI 10.5281/zenodo.24794119 applies to the archived v1.4; no DOI has been minted for the current development version.

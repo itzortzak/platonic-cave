@@ -1,6 +1,12 @@
-# Έκδοση ανάπτυξης v1.5.0-dev.8
+# Έκδοση ανάπτυξης v1.5.0-dev.9
 
 Η δημοσιευμένη σταθερή έκδοση παραμένει η [v1.4.1](https://github.com/itzortzak/platonic-cave/releases/tag/v1.4.1). Η παρούσα έκδοση ανάπτυξης δεν έχει DOI. Ο DOI [10.5281/zenodo.24794119](https://doi.org/10.5281/zenodo.24794119) αφορά την προγενέστερη v1.4.
+
+## v1.5.0-dev.9 — Αγγλόφωνη πρόσβαση και τεκμηρίωση
+
+- [English 3D application](en/index.html): English stage descriptions, assessment, passage commentary, vision and comparative activities; ancient Greek excerpts unchanged.
+- [English museum guide](en/museum.html) and [English worksheets guide](en/worksheets.html): condensed English companions; the complete interactive catalogue and worksheets remain Greek at this stage.
+- [Research documentation](RESEARCH.md) · [English README](README.en.md). The English main page is generated from `index.html` with `node scripts/build-en.cjs`; after source edits, review the translation map and regenerate. Language navigation opens a new page; export responses first.
 
 ## v1.5.0-dev.8 — Φύλλα εργασίας και αξιολόγηση
 
@@ -42,7 +48,7 @@
 
 # Το σπήλαιο του Πλάτωνα — Plato’s Cave 3D
 
-**Έκδοση ανάπτυξης 1.5.0-dev.8 · Εκπαιδευτική εφαρμογή για τη Γ΄ Λυκείου**
+**Έκδοση ανάπτυξης 1.5.0-dev.9 · Εκπαιδευτική εφαρμογή για τη Γ΄ Λυκείου**
 
 Διαδραστική σχηματική αναπαράσταση της αλληγορίας του σπηλαίου (Πλάτων, Πολιτεία Ζ΄), με έξι στάδια διερεύνησης, αρχαιοελληνικά χωρία, νεοελληνικές αποδόσεις, ερωτήσεις και ανατροφοδότηση. Συνοδεύει το διδακτικό σενάριο «Από τον φιλοσοφικό λόγο στην εικόνα: Η πρόσληψη της πλατωνικής αλληγορίας του σπηλαίου στη διδακτική των Αρχαίων Ελληνικών».
 
