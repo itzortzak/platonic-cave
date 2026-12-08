@@ -18,7 +18,7 @@ const url=name=>pathToFileURL(path.resolve(name)).href;
     console.log(name+' '+label+' axe violations: '+JSON.stringify(violations));
     assert.deepEqual(violations,[],label+' automated WCAG findings');
    };
-   const reflow=async label=>{for(const width of [320,390,768,1280]){await page.setViewportSize({width,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' '+label+' overflow at '+width)}};
+   const reflow=async label=>{for(const width of [320,390,768,1280]){await page.setViewportSize({width,height:844});const overflow=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('body *')].filter(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.right>innerWidth+1}).slice(0,12).map(el=>el.tagName+'#'+el.id+'.'+(typeof el.className==='string'?el.className:''))}));assert(overflow.scrollWidth<=overflow.width+1,name+' '+label+' overflow at '+width+' '+JSON.stringify(overflow))}};
    await page.goto(url('index.html'));await reflow('cave');
    await page.setViewportSize({width:390,height:844});await page.locator('#steps button').nth(3).click();
    await page.click('#free');

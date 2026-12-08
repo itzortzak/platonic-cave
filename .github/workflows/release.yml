@@ -87,6 +87,8 @@ jobs:
         run: node tests/navigation.cjs
       - name: Check renderer caching and visibility regression
         run: node tests/performance.cjs
+      - name: Classroom presentation and tour regression
+        run: node tests/classroom.cjs
       - name: Cross-browser accessibility and responsive regression
         run: node tests/accessibility.cjs
       - name: Test digital museum
