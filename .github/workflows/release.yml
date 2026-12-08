@@ -6,6 +6,7 @@ on:
       - index.html
       - README.md
       - museum.html
+      - worksheets.html
       - tests/**
       - RELEASE_NOTES.md
       - .github/workflows/release.yml
@@ -95,6 +96,8 @@ jobs:
         run: node tests/accessibility.cjs
       - name: Museum catalog metadata and export regression
         run: node tests/museum-catalog.cjs
+      - name: Worksheet and assessment export regression
+        run: node tests/worksheets.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
