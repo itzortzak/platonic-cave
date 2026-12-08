@@ -2,7 +2,7 @@
 
 Development version 1.5.0-dev.9. Created by Ioannis K. Tzortzakakis. This is a schematic educational interpretation of Plato, Republic VII, 514a–521b, for upper-secondary learners and wider audiences.
 
-Open [the English 3D application](en/index.html) or [the Greek application](index.html). The English museum and worksheet pages are **condensed guides**, not complete localisations of all interactive features. The Greek originals retain the complete interactive catalogue, note-taking, worksheet exports and rubric. Switching language opens another page; export responses first.
+Open [the English 3D application](en/index.html) or [the Greek application](index.html). The English museum retains the interactive catalogue, note-taking and export. The English worksheet page is a condensed guide; the Greek original retains the full worksheet exports and rubric. Switching language opens another page; export responses first.
 
 The 3D application uses WebGL with a Canvas fallback; no runtime external libraries or accounts are required. The geometry is interpretative, not archaeological reconstruction. Shadows are geometric projections; echo, visual adjustment and water reflections are schematic. Read [Research and sources](RESEARCH.md).
 

@@ -14,7 +14,7 @@ The application interprets Plato's cave allegory through a schematic spatial mod
 
 ## Reception catalogue / Κατάλογος πρόσληψης
 
-Institutional records and rights notes are provided per object in [the Greek catalogue](museum.html). An English overview is [available here](en/museum.html). Explicit references (titles, inscriptions, institutional descriptions or dialogue) are distinguished from comparative interpretations. The collection is not a claim of continuous transmission or an exhaustive corpus. See [the iconography audit](ICONOGRAPHY_AUDIT.md) for the existing spatial model's textual basis. External image availability and licences should be checked before reuse.
+Institutional records and rights notes are provided per object in [the Greek catalogue](museum.html). An English interactive catalogue is [available here](en/museum.html). Explicit references (titles, inscriptions, institutional descriptions or dialogue) are distinguished from comparative interpretations. The collection is not a claim of continuous transmission or an exhaustive corpus. See [the iconography audit](ICONOGRAPHY_AUDIT.md) for the existing spatial model's textual basis. External image availability and licences should be checked before reuse.
 
 ## Educational method / Διδακτική μέθοδος
 
@@ -26,7 +26,7 @@ Hardwick, L. (2003). *Reception studies*. Oxford University Press.
 
 Forde, S. (2019). Using classical reception to develop students’ engagement with classical literature in translation. *Journal of Classics Teaching, 20*(39), 14–23. https://doi.org/10.1017/S2058631019000035
 
-These references are carried forward from the existing museum documentation. Further bibliographic expansion and verification of individual catalogue links remain scholarly editorial work.
+The bibliographic identities of Hardwick (2003) and Forde (2019) were checked against publication records. Further bibliographic expansion and verification of individual catalogue links remain scholarly editorial work.
 
 ## Version and citation
 
