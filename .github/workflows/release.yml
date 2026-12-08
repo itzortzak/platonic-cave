@@ -85,6 +85,8 @@ jobs:
         run: node tests/iconography.cjs
       - name: Check navigation and input regression
         run: node tests/navigation.cjs
+      - name: Check renderer caching and visibility regression
+        run: node tests/performance.cjs
       - name: Test digital museum
         run: |
           node <<'NODE'
