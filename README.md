@@ -6,7 +6,7 @@
 
 - [English 3D application](en/index.html): English stage descriptions, assessment, passage commentary, vision and comparative activities; ancient Greek excerpts unchanged.
 - [English interactive museum](en/museum.html) and [English interactive worksheets](en/worksheets.html): translated records, filters, comparison, exports, worksheets, suggested approaches and rubric.
-- [Research documentation](RESEARCH.md) · [English README](README.en.md). All three English pages are generated from their Greek sources with `node scripts/build-en.cjs`; after source edits, review the translation map and regenerate. Language navigation opens a new page; export responses first.
+- [Research documentation](RESEARCH.md) · [English README](README.en.md). All three English pages are generated from their Greek sources with `node scripts/build-en.cjs`; after source edits, review the translation map and regenerate. Language navigation opens a new page; export responses first. Ο έλεγχος ισοδυναμίας αντιπαραβάλλει τα χωρία, τους 30 δείκτες ορθών απαντήσεων, τις έξι θέσεις θέασης και τη γεωμετρία.
 
 ## v1.5.0-dev.8 — Φύλλα εργασίας και αξιολόγηση
 

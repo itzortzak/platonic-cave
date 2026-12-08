@@ -22,11 +22,25 @@ Six exploration stages, thirteen textual links, five visual adjustment diagrams,
 
 ## Bibliography / Βιβλιογραφία
 
+### Primary edition for reference / Έκδοση αναφοράς
+
+Plato. (1902). *Platonis opera* (J. Burnet, Ed.; Vol. 4). Clarendon Press. [Perseus Catalog record](https://catalog.perseus.org/catalog/urn%3Acts%3AGreekLit%3Atlg0059.tlg030.opp-grc1). The digital CGL text remains the immediate source for the application’s excerpts.
+
+### Secondary literature / Δευτερογενής βιβλιογραφία
+
 Hardwick, L. (2003). *Reception studies*. Oxford University Press.
 
 Forde, S. (2019). Using classical reception to develop students’ engagement with classical literature in translation. *Journal of Classics Teaching, 20*(39), 14–23. https://doi.org/10.1017/S2058631019000035
 
-The bibliographic identities of Hardwick (2003) and Forde (2019) were checked against publication records. Further bibliographic expansion and verification of individual catalogue links remain scholarly editorial work.
+### Additional scholarly reading / Συμπληρωματική βιβλιογραφία
+
+Annas, J. (1981). *An introduction to Plato's Republic*. Clarendon Press. [Library catalogue record](https://iucat.iu.edu/lilly/4545879).
+
+Hardwick, L., & Stray, C. (Eds.). (2008). *A companion to classical receptions*. Blackwell Publishing. https://doi.org/10.1002/9780470696507
+
+Bibliographic identities were checked against publication or academic library records. The additional works are suggested scholarly reading, not claims that every interpretation in the application derives from particular pages of them. Further bibliographic expansion and verification of individual catalogue links remain scholarly editorial work.
+
+Τα βιβλιογραφικά στοιχεία διασταυρώθηκαν με εκδοτικούς ή πανεπιστημιακούς καταλόγους. Οι συμπληρωματικοί τίτλοι προσφέρονται για περαιτέρω μελέτη, χωρίς να αποδίδονται σε αυτούς οι επιμέρους ερμηνευτικές διατυπώσεις της εφαρμογής.
 
 ## Version and citation
 

@@ -6,7 +6,7 @@ Open [the English 3D application](en/index.html) or [the Greek application](inde
 
 The 3D application uses WebGL with a Canvas fallback; no runtime external libraries or accounts are required. The geometry is interpretative, not archaeological reconstruction. Shadows are geometric projections; echo, visual adjustment and water reflections are schematic. Read [Research and sources](RESEARCH.md).
 
-Build the English pages with `node scripts/build-en.cjs`. Their sources are the Greek HTML files and three versioned translation maps in `locales/`. Review the translation map when changing Greek content. Run `node scripts/build-en.cjs --check` to check reproducibility. Browser tests use Playwright and axe-core.
+Build the English pages with `node scripts/build-en.cjs`. Their sources are the Greek HTML files and three versioned translation maps in `locales/`. Review the translation map when changing Greek content. Run `node scripts/build-en.cjs --check` to check reproducibility. Browser tests use Playwright and axe-core. The language regression compares the ancient Greek passages, all 30 correct-answer indices, six viewpoints and geometry between the two editions.
 
 ## Citation
 
