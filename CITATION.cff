@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Development version; cite the specific published archived release for scholarly use. The DOI of v1.4 does not identify this version."
 type: software
-version: "1.5.0-dev.2"
+version: "1.5.0-dev.3"
 title: "Το σπήλαιο του Πλάτωνα — Plato’s Cave 3D"
 authors:
   - family-names: "Tzortzakakis"
