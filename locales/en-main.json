@@ -247,5 +247,8 @@
   "Δεν απαιτείται λογαριασμός. Οι απαντήσεις μένουν προσωρινά στη σελίδα. Δεν ενσωματώνονται επεισόδια ή στιγμιότυπα.": "No account is required. Responses remain temporarily on the page. Episodes and stills are not embedded.",
   "Επίλεξε επίπεδο δυσκολίας. Κάθε επίπεδο περιλαμβάνει δέκα ερωτήσεις με τυχαία σειρά ερωτήσεων και επιλογών. Στο τέλος εμφανίζονται η βαθμολογία, οι απαντήσεις σου, οι ορθές απαντήσεις και επεξηγήσεις.": "Choose a difficulty level. Each contains ten questions with randomised question and option order. At the end you can see your score, choices, correct answers and explanations.",
   "ΣΤΑΔΙΟ": "STAGE",
-  "Φωτιά: σβηστή": "Fire: off"
+  "Φωτιά: σβηστή": "Fire: off",
+  "Το DOI της v1.4 δεν ταυτοποιεί τη v1.5.0. Για τη νέα έκδοση χρησιμοποιήστε την παραπομπή λογισμικού και τη σελίδα της συγκεκριμένης έκδοσης μέχρι να επιβεβαιωθεί χωριστό DOI.": "The v1.4 DOI does not identify v1.5.0. Use the software citation and the specific release page until a separate DOI is confirmed.",
+  "Επιστημονική τεκμηρίωση.": "Research documentation.",
+  "Έκδοση v1.5.0": "Release v1.5.0"
 }

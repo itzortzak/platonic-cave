@@ -44,4 +44,4 @@ Bibliographic identities were checked against publication or academic library re
 
 ## Version and citation
 
-Consult [CITATION.cff](CITATION.cff) and [the release archive](https://github.com/itzortzak/platonic-cave/releases). DOI 10.5281/zenodo.24794119 applies to the archived v1.4; no DOI has been minted for the current development version.
+Consult [CITATION.cff](CITATION.cff) and [the release archive](https://github.com/itzortzak/platonic-cave/releases). DOI 10.5281/zenodo.24794119 applies to the archived v1.4; a new DOI for v1.5.0 must be independently verified before being cited.

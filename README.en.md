@@ -1,6 +1,6 @@
 # Plato’s Cave 3D
 
-Development version 1.5.0-dev.9. Created by Ioannis K. Tzortzakakis. This is a schematic educational interpretation of Plato, Republic VII, 514a–521b, for upper-secondary learners and wider audiences.
+Version 1.5.0. Created by Ioannis K. Tzortzakakis. This is a schematic educational interpretation of Plato, Republic VII, 514a–521b, for upper-secondary learners and wider audiences.
 
 Open [the English 3D application](en/index.html) or [the Greek application](index.html). The [English museum](en/museum.html) and [English worksheets](en/worksheets.html) retain the interactive catalogue, note-taking, worksheet exports and rubric. Switching language opens another page; export responses first.
 
@@ -10,6 +10,6 @@ Build the English pages with `node scripts/build-en.cjs`. Their sources are the 
 
 ## Citation
 
-Tzortzakakis, I. K. (2026). *Plato’s Cave 3D* (version 1.5.0-dev.9, development) [Software]. GitHub. https://github.com/itzortzak/platonic-cave
+Tzortzakakis, I. K. (2026). *Plato’s Cave 3D* (version 1.5.0) [Software]. GitHub. https://github.com/itzortzak/platonic-cave
 
-The development version has no DOI. DOI 10.5281/zenodo.24794119 identifies archived v1.4, not the current development branch. Cite the appropriate archived version.
+DOI 10.5281/zenodo.24794119 identifies archived v1.4, not v1.5.0. Cite the [version-specific GitHub release](https://github.com/itzortzak/platonic-cave/releases/tag/v1.5.0) until a new DOI is verified.

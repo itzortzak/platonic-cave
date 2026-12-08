@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "Development version; cite the specific published archived release for scholarly use. The DOI of v1.4 does not identify this version."
+message: "Please cite this specific software version. The DOI of archived v1.4 does not identify v1.5.0."
 type: software
-version: "1.5.0-dev.9"
+version: "1.5.0"
+date-released: "2026-12-08"
+url: "https://itzortzak.github.io/platonic-cave/"
 title: "Το σπήλαιο του Πλάτωνα — Plato’s Cave 3D"
 authors:
   - family-names: "Tzortzakakis"
