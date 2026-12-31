@@ -1,3 +1,13 @@
+# v1.6.0 — 31 Δεκεμβρίου 2026
+
+- 18 philological entries (five new), with passage-specific sources, revised Stephanus references and school-reader alignment.
+- Reviewed 30 closed-response questions, 16 worksheet activities, six 3D stages, five vision diagrams, eleven reception records and rights notes. Comparative film activities are optional and have text-based alternatives.
+- Preserved both language editions, 3D geometry, museum, assessment and existing visual design.
+- Detailed audit and teaching guide: AUDIT_2026-12-31.md, TEACHING_GUIDE.md, assessment-review.json.
+- Release only after static and browser checks; no new Zenodo DOI or new general licence claimed.
+
+---
+
 ## v1.5.0 — Bilingual learning environment / Δίγλωσσο μαθησιακό περιβάλλον
 
 - Greek and English interactive editions of the 3D cave, museum and worksheets.
