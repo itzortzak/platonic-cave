@@ -17,9 +17,9 @@ function invariants(file){
 }
 const greek=invariants('index.html'),english=invariants('en/index.html');
 assert.deepEqual(english,greek,'Translated edition must retain textual, geometry and answer invariants');
-assert.deepEqual(greek.levels.map(a=>a.length),[10,10,10]);assert.equal(greek.passages.length,13);
+assert.deepEqual(greek.levels.map(a=>a.length),[10,10,10]);assert.equal(greek.passages.length,18);
 assert.equal(block(fs.readFileSync('index.html','utf8'),'function world(ov)','let staticCache='),block(fs.readFileSync('en/index.html','utf8'),'function world(ov)','let staticCache='),'World and dynamic geometry must be identical');
-console.log('All 30 answer indices, 13 primary passages and six viewpoints match; renderer geometry unchanged');
+console.log('All 30 answer indices, 18 primary passages and six viewpoints match; renderer geometry unchanged');
 
 (async()=>{for(const [name,type] of Object.entries({chromium,firefox,webkit})){const browser=await type.launch({headless:true,...(name==='chromium'?{args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}: {})});try{
 const page=await browser.newPage({viewport:{width:1280,height:800},reducedMotion:'reduce'});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.route('https://**/*',r=>r.abort());

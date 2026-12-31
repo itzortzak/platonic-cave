@@ -1,6 +1,6 @@
 const fs=require('node:fs');const path=require('node:path');const vm=require('node:vm');const assert=require('node:assert/strict');
 const version=fs.readFileSync('CITATION.cff','utf8').match(/^version: "([^"]+)"/m)?.[1];
-assert.equal(version,'1.5.0');
+assert.equal(version,'1.6.0');
 const files=['index.html','museum.html','worksheets.html','en/index.html','en/museum.html','en/worksheets.html'];
 const html=Object.fromEntries(files.map(p=>[p,fs.readFileSync(p,'utf8')]));
 for(const [p,c] of Object.entries(html)){

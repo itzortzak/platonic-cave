@@ -1,0 +1,685 @@
+{
+  "version": "1.6.0",
+  "questions": [
+    {
+      "id": "basic-1",
+      "question": "Γιατί θεωρούν οι δεσμώτες τις σκιές αληθινές;",
+      "options": [
+        "Επειδή γνωρίζουν ήδη τα αντικείμενα.",
+        "Επειδή η εμπειρία τους περιορίζεται σε αυτές.",
+        "Επειδή τις επιλέγουν αντί της γνώσης."
+      ],
+      "answer": "Επειδή η εμπειρία τους περιορίζεται σε αυτές.",
+      "feedback": "Οι δεσμοί περιορίζουν την εμπειρία τους. Η πλάνη δεν είναι αναγκαστικά συνειδητή επιλογή.",
+      "source": "515a–c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-2",
+      "question": "Γιατί δυσκολεύεται αρχικά να αναγνωρίσει τα αντικείμενα;",
+      "options": [
+        "Το φως και η νέα εμπειρία τον αποπροσανατολίζουν.",
+        "Η αλήθεια είναι πάντοτε ευχάριστη.",
+        "Τα αντικείμενα εξαφανίζονται."
+      ],
+      "answer": "Το φως και η νέα εμπειρία τον αποπροσανατολίζουν.",
+      "feedback": "Η αλλαγή του γνωστικού προσανατολισμού απαιτεί προσπάθεια και προσαρμογή.",
+      "source": "515c–d",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-3",
+      "question": "Τι βρίσκεται μεταξύ φωτιάς και δεσμωτών;",
+      "options": [
+        "Ο απέναντι τοίχος.",
+        "Η έξοδος προς τον ήλιο.",
+        "Ο δρόμος με το τοιχίο και τα ομοιώματα."
+      ],
+      "answer": "Ο δρόμος με το τοιχίο και τα ομοιώματα.",
+      "feedback": "Ο δρόμος και το τοιχίο παρεμβάλλονται. Τα ομοιώματα εξέχουν πάνω από το τοιχίο και προβάλλουν σκιές.",
+      "source": "514b–515a",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-4",
+      "question": "Ποια ιδέα αναδεικνύει η δύσκολη ανάβαση;",
+      "options": [
+        "Η παιδεία είναι στιγμιαία.",
+        "Η παιδεία απαιτεί προσπάθεια και σταδιακή εξοικείωση.",
+        "Η σωματική όραση αρκεί για κάθε γνώση."
+      ],
+      "answer": "Η παιδεία απαιτεί προσπάθεια και σταδιακή εξοικείωση.",
+      "feedback": "Η δύσκολη μετάβαση δηλώνει την απαιτητική πορεία προς τη γνώση.",
+      "source": "515e–516b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-5",
+      "question": "Τι είναι η παιδεία κατά τον Πλάτωνα;",
+      "options": [
+        "Μεταφορά έτοιμων γνώσεων χωρίς ενεργό συμμετοχή.",
+        "Απλή εξάσκηση των αισθήσεων.",
+        "Μεταστροφή της γνωστικής δύναμης ολόκληρης της ψυχής."
+      ],
+      "answer": "Μεταστροφή της γνωστικής δύναμης ολόκληρης της ψυχής.",
+      "feedback": "Η περιαγωγή αφορά ολόκληρη την ψυχή και τον ορθό προσανατολισμό της προς το Αγαθό.",
+      "source": "518b–d",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-6",
+      "question": "Ποιος είναι ο σκοπός της επιστροφής των φιλοσόφων;",
+      "options": [
+        "Η ευημερία και η συνοχή ολόκληρης της πόλης.",
+        "Η διατήρηση της ατομικής τους ευτυχίας μόνο.",
+        "Η αποφυγή κάθε δημόσιας ευθύνης."
+      ],
+      "answer": "Η ευημερία και η συνοχή ολόκληρης της πόλης.",
+      "feedback": "Ο νόμος μεριμνά για το σύνολο. Η γνώση συνδέεται με την ευθύνη απέναντι στην πόλη (519e–520a).",
+      "source": "519e–520c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-7",
+      "question": "Στο υποθετικό παράδειγμα της ηχούς, σε τι αποδίδουν οι δεσμώτες τη φωνή;",
+      "options": [
+        "Στη φωτιά.",
+        "Στη σκιά που περνά.",
+        "Στον ήλιο."
+      ],
+      "answer": "Στη σκιά που περνά.",
+      "feedback": "515b: η περιορισμένη εμπειρία οδηγεί σε λανθασμένη απόδοση της φωνής.",
+      "source": "515b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-8",
+      "question": "Ποια είναι η σειρά εξοικείωσης με τη θέαση έξω από το σπήλαιο;",
+      "options": [
+        "Ήλιος – άστρα – αντικείμενα – σκιές.",
+        "Αντικείμενα – ήλιος – είδωλα – άστρα.",
+        "Σκιές – είδωλα στο νερό – αντικείμενα – νυχτερινός ουρανός – ήλιος."
+      ],
+      "answer": "Σκιές – είδωλα στο νερό – αντικείμενα – νυχτερινός ουρανός – ήλιος.",
+      "feedback": "516a–b: η όραση προσαρμόζεται σταδιακά.",
+      "source": "516a–b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "basic-9",
+      "question": "Ποια διαφορά υπάρχει ανάμεσα στις σκιές και την προβολή στο Time Theater;",
+      "options": [
+        "Οι σκιές συντηρούν την άγνοια, η προβολή μπορεί να συμβάλει στην αυτογνωσία.",
+        "Η θέαση των σκιών οδηγεί αυτομάτως στο Αγαθό.",
+        "Οι δύο περιπτώσεις είναι ταυτόσημες."
+      ],
+      "answer": "Οι σκιές συντηρούν την άγνοια, η προβολή μπορεί να συμβάλει στην αυτογνωσία.",
+      "feedback": "S01E01 και 515c: οι εικόνες αποκτούν διαφορετική αφηγηματική και φιλοσοφική λειτουργία.",
+      "source": "515c; Loki S01E01 (comparative)",
+      "review": "Comparative interpretation; no proof of direct reception; use supplied description rather than requiring access to the episode."
+    },
+    {
+      "id": "basic-10",
+      "question": "Τι τεκμηριώνει από μόνη της η θεματική ομοιότητα του Loki με τον Πλάτωνα;",
+      "options": [
+        "Την πιστή διασκευή της Πολιτείας.",
+        "Τη δυνατότητα συγκριτικής ερμηνείας, όχι την άμεση επίδραση.",
+        "Την αποδεδειγμένη μελέτη του Πλάτωνα από τους δημιουργούς."
+      ],
+      "answer": "Τη δυνατότητα συγκριτικής ερμηνείας, όχι την άμεση επίδραση.",
+      "feedback": "Η εννοιολογική αναλογία διακρίνεται από την ιστορικά τεκμηριωμένη πρόσληψη.",
+      "source": "Loki; method of reception",
+      "review": "Comparative interpretation; no proof of direct reception; use supplied description rather than requiring access to the episode."
+    },
+    {
+      "id": "middle-1",
+      "question": "Ποια λειτουργία έχει το «ἀπείκασον» (514a);",
+      "options": [
+        "Εισάγει μια αναλογική παράσταση της φύσης μας σε σχέση με την παιδεία και την απαιδευσία.",
+        "Δηλώνει ότι ο Γλαύκων έχει ήδη επισκεφθεί το σπήλαιο.",
+        "Εισάγει απόδειξη με ιστορική μαρτυρία."
+      ],
+      "answer": "Εισάγει μια αναλογική παράσταση της φύσης μας σε σχέση με την παιδεία και την απαιδευσία.",
+      "feedback": "514a: προστακτική αορίστου του ἀπεικάζω, με την οποία εισάγεται η αλληγορική παράσταση.",
+      "source": "514a",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-2",
+      "question": "Τι προσδιορίζει το «ἐκ παίδων» (514a);",
+      "options": [
+        "Την καταγωγή των ομοιωμάτων.",
+        "Την έναρξη της κατάστασης των δεσμωτών από την παιδική ηλικία.",
+        "Τη διάρκεια της ανάβασης."
+      ],
+      "answer": "Την έναρξη της κατάστασης των δεσμωτών από την παιδική ηλικία.",
+      "feedback": "514a: χρονικός προσδιορισμός που δηλώνει αφετηρία στον χρόνο.",
+      "source": "514a",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-3",
+      "question": "Ποια χωρική σχέση δηλώνει το «ὄπισθεν αὐτῶν» (514b);",
+      "options": [
+        "Η φωτιά βρίσκεται απέναντι από τους δεσμώτες.",
+        "Το τοιχίο βρίσκεται πίσω από τη φωτιά.",
+        "Η φωτιά καίει πίσω από τους δεσμώτες."
+      ],
+      "answer": "Η φωτιά καίει πίσω από τους δεσμώτες.",
+      "feedback": "514b: η γενική αὐτῶν εξαρτάται από το ὄπισθεν.",
+      "source": "514b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-4",
+      "question": "Ποια είναι η συντακτική λειτουργία του «ἀδυνάτους» στο 514b;",
+      "options": [
+        "Κατηγορούμενο στο νοούμενο υποκείμενο του απαρεμφάτου, τους δεσμώτες.",
+        "Επιθετικός προσδιορισμός στη φωτιά.",
+        "Αντικείμενο του απαρεμφάτου περιάγειν."
+      ],
+      "answer": "Κατηγορούμενο στο νοούμενο υποκείμενο του απαρεμφάτου, τους δεσμώτες.",
+      "feedback": "514b: «κύκλῳ δὲ τὰς κεφαλὰς … ἀδυνάτους περιάγειν»· χαρακτηρίζει τους δεσμώτες.",
+      "source": "514b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-5",
+      "question": "Ποια σημασία έχει το «περιάγειν τὸν αὐχένα» (515c);",
+      "options": [
+        "Να σκύψει προς το έδαφος.",
+        "Να στρέψει τον αυχένα του.",
+        "Να βαδίσει γύρω από το τοιχίο."
+      ],
+      "answer": "Να στρέψει τον αυχένα του.",
+      "feedback": "515c: η σωματική στροφή αποτελεί μέρος της αναγκαστικής απελευθέρωσης.",
+      "source": "515c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-6",
+      "question": "Ποια σημασιολογική αντίθεση αναδεικνύει το «ἐκ τοῦ γιγνομένου … εἰς τὸ ὄν» (518c);",
+      "options": [
+        "Αντίθεση ανάμεσα στο παρελθόν και το μέλλον.",
+        "Αντίθεση ανάμεσα στην πόλη και την ύπαιθρο.",
+        "Μετάβαση από το πεδίο του γίγνεσθαι προς το ον."
+      ],
+      "answer": "Μετάβαση από το πεδίο του γίγνεσθαι προς το ον.",
+      "feedback": "518c: η χωρική μεταφορά εκφράζει γνωσιολογικό προσανατολισμό.",
+      "source": "518c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-7",
+      "question": "Σε τι αναφέρεται το «σὺν ὅλῃ τῇ ψυχῇ» (518c);",
+      "options": [
+        "Στον συνολικό χαρακτήρα της μεταστροφής.",
+        "Μόνο στη σωματική όραση.",
+        "Στην απομνημόνευση ενός ορισμού."
+      ],
+      "answer": "Στον συνολικό χαρακτήρα της μεταστροφής.",
+      "feedback": "518c: η παιδεία αφορά ολόκληρη την ψυχή, όχι απλώς ένα γνωστικό όργανο.",
+      "source": "518c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-8",
+      "question": "Πώς αποδίδεται το ρηματικό επίθετο «καταβατέον» (520c);",
+      "options": [
+        "Είναι δυνατόν να κατέβει.",
+        "Πρέπει να κατέβει.",
+        "Είχε ήδη κατέβει."
+      ],
+      "answer": "Πρέπει να κατέβει.",
+      "feedback": "520c: απρόσωπη χρήση του ρηματικού επιθέτου σε -τέον, με σημασία αναγκαιότητας.",
+      "source": "520c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-9",
+      "question": "Ποια λειτουργία έχει η αναφορά στον νόμο στο 519e–520a;",
+      "options": [
+        "Αναιρεί την παιδευτική αξία της ανάβασης.",
+        "Απαλλάσσει τους φιλοσόφους από την ευθύνη.",
+        "Θεμελιώνει την υποχρέωση μέριμνας για την ευημερία του συνόλου."
+      ],
+      "answer": "Θεμελιώνει την υποχρέωση μέριμνας για την ευημερία του συνόλου.",
+      "feedback": "519e–520a: ο νόμος συνδέει τα μέλη της πόλης προς κοινό όφελος.",
+      "source": "519e–520a",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "middle-10",
+      "question": "Πώς ελέγχεται μια ψηφιακή αναπαράσταση του σπηλαίου;",
+      "options": [
+        "Με αντιπαραβολή των χωρικών σχέσεων με τα χωρία 514a–515b.",
+        "Μόνο από τον βαθμό φωτορεαλισμού της.",
+        "Από την ομοιότητά της με οποιοδήποτε σπήλαιο."
+      ],
+      "answer": "Με αντιπαραβολή των χωρικών σχέσεων με τα χωρία 514a–515b.",
+      "feedback": "Η φιλολογική πιστότητα δεν ταυτίζεται με την αισθητική αληθοφάνεια.",
+      "source": "514a–515b; model limits",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-1",
+      "question": "Ποιο είναι το ρητά διατυπωμένο αντικείμενο της αλληγορίας στην αρχή του 514a;",
+      "options": [
+        "Η ανθρώπινη φύση ως προς την παιδεία και την απαιδευσία.",
+        "Η κατασκευή ενός ιδεώδους θεάτρου.",
+        "Η ιστορική καταγωγή της πόλης."
+      ],
+      "answer": "Η ανθρώπινη φύση ως προς την παιδεία και την απαιδευσία.",
+      "feedback": "514a: ο Σωκράτης ορίζει εξαρχής το πεδίο της αναλογίας.",
+      "source": "514a",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-2",
+      "question": "Ποια είναι η σχέση ανάμεσα στις σκιές και την αλήθεια για τους δεσμώτες;",
+      "options": [
+        "Γνωρίζουν ότι είναι κατασκευασμένες και τις προτιμούν.",
+        "Εκλαμβάνουν τις σκιές ως το αληθές επειδή αγνοούν τα αίτιά τους.",
+        "Αντιλαμβάνονται το Αγαθό μέσω των σκιών."
+      ],
+      "answer": "Εκλαμβάνουν τις σκιές ως το αληθές επειδή αγνοούν τα αίτιά τους.",
+      "feedback": "515c: η πλάνη οφείλεται στον περιορισμό της εμπειρίας και της κρίσης.",
+      "source": "515b–c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-3",
+      "question": "Γιατί η αναγκαστική απελευθέρωση δεν ισοδυναμεί με ολοκληρωμένη παιδεία;",
+      "options": [
+        "Η κατάργηση των δεσμών καταργεί την ανάγκη ερμηνείας.",
+        "Η παιδεία περιορίζεται στην αλλαγή του χώρου.",
+        "Η νέα θέαση απαιτεί μεταστροφή, εξοικείωση και γνωστική προσπάθεια."
+      ],
+      "answer": "Η νέα θέαση απαιτεί μεταστροφή, εξοικείωση και γνωστική προσπάθεια.",
+      "feedback": "515c–516b: η μεταβολή της κατάστασης δεν εξασφαλίζει ακαριαία γνώση.",
+      "source": "515c–516b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-4",
+      "question": "Τι δηλώνει η αναλογία του ήλιου με το Αγαθό;",
+      "options": [
+        "Ο ήλιος λειτουργεί ως αισθητή αναλογία της γνωσιολογικής λειτουργίας του Αγαθού.",
+        "Ο φυσικός ήλιος ταυτίζεται κυριολεκτικά με το Αγαθό.",
+        "Το Αγαθό είναι ένα από τα ομοιώματα του σπηλαίου."
+      ],
+      "answer": "Ο ήλιος λειτουργεί ως αισθητή αναλογία της γνωσιολογικής λειτουργίας του Αγαθού.",
+      "feedback": "517b–c: η αναλογία φωτός και γνώσης δεν είναι κυριολεκτική ταυτότητα.",
+      "source": "517b–c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-5",
+      "question": "Ποια θέση απορρίπτει ο Σωκράτης στο 518b–c;",
+      "options": [
+        "Ότι η παιδεία απαιτεί προσανατολισμό.",
+        "Ότι η παιδεία εισάγει γνώση σε ψυχή που δεν διαθέτει τη γνωστική δύναμη.",
+        "Ότι η αλήθεια απαιτεί προσπάθεια."
+      ],
+      "answer": "Ότι η παιδεία εισάγει γνώση σε ψυχή που δεν διαθέτει τη γνωστική δύναμη.",
+      "feedback": "518b–c: η δύναμη του μανθάνειν προϋπάρχει στην ψυχή.",
+      "source": "518b–d",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-6",
+      "question": "Πώς ερμηνεύεται η διπλή σύγχυση της όρασης στο 518a;",
+      "options": [
+        "Κάθε σύγχυση αποτελεί ένδειξη άγνοιας.",
+        "Μόνο η είσοδος στο φως προκαλεί δυσκολία.",
+        "Η μετάβαση και προς τις δύο κατευθύνσεις μπορεί να προκαλέσει προσωρινή δυσχέρεια."
+      ],
+      "answer": "Η μετάβαση και προς τις δύο κατευθύνσεις μπορεί να προκαλέσει προσωρινή δυσχέρεια.",
+      "feedback": "518a: η κρίση για την κατάσταση μιας ψυχής απαιτεί εξέταση της κατεύθυνσης της μεταβολής της.",
+      "source": "518a–b",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-7",
+      "question": "Γιατί οι φιλόσοφοι δεν μπορούν να παραμείνουν μόνο στην άνω θέαση;",
+      "options": [
+        "Η δικαιοσύνη της ιδεώδους πόλης συνδέει την παιδεία τους με δημόσια ευθύνη.",
+        "Η φιλοσοφική γνώση είναι άχρηστη για την πόλη.",
+        "Ο νόμος απορρίπτει τη γνώση του Αγαθού."
+      ],
+      "answer": "Η δικαιοσύνη της ιδεώδους πόλης συνδέει την παιδεία τους με δημόσια ευθύνη.",
+      "feedback": "519c–520c: η παιδεία των φιλοσόφων θεμελιώνει την υποχρέωση επιστροφής.",
+      "source": "519c–520c",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-8",
+      "question": "Ποια είναι η βασική διαφορά ανάμεσα στο τέλος του Loki και στο χρέος του φιλοσόφου;",
+      "options": [
+        "Και οι δύο απομονώνονται μόνιμα από το κοινωνικό σύνολο.",
+        "Ο Loki αναλαμβάνει εκούσια απομόνωση, ενώ ο φιλόσοφος υποχρεώνεται να επιστρέψει στην κοινή ζωή.",
+        "Ο Loki επιστρέφει στην πλατωνική πολιτεία ως νομοθέτης."
+      ],
+      "answer": "Ο Loki αναλαμβάνει εκούσια απομόνωση, ενώ ο φιλόσοφος υποχρεώνεται να επιστρέψει στην κοινή ζωή.",
+      "feedback": "519b–520c και S02E06: κοινή υπέρβαση ατομικού συμφέροντος, διαφορετική μορφή ευθύνης.",
+      "source": "519b–520c; Loki S02E06 (comparative)",
+      "review": "Comparative interpretation; no proof of direct reception; use supplied description rather than requiring access to the episode."
+    },
+    {
+      "id": "advanced-9",
+      "question": "Γιατί το χαρακτικό του Saenredam και η σειρά Loki δεν αποτελούν ισοδύναμα τεκμήρια πρόσληψης;",
+      "options": [
+        "Επειδή η τηλεόραση δεν επιδέχεται φιλοσοφική ερμηνεία.",
+        "Επειδή το χαρακτικό δεν έχει σχέση με τον Πλάτωνα.",
+        "Επειδή η δηλωμένη εικαστική αναφορά στον Πλάτωνα διαφέρει από τη συγκριτική ανάγνωση χωρίς τεκμήριο άμεσης επίδρασης."
+      ],
+      "answer": "Επειδή η δηλωμένη εικαστική αναφορά στον Πλάτωνα διαφέρει από τη συγκριτική ανάγνωση χωρίς τεκμήριο άμεσης επίδρασης.",
+      "feedback": "Η ιστορική τεκμηρίωση και η ερμηνευτική αναλογία διακρίνονται μεθοδολογικά.",
+      "source": "Saenredam NGA 1983.61.1; Disney media kit",
+      "review": "Retain answer index; checked against cited passage or stated method."
+    },
+    {
+      "id": "advanced-10",
+      "question": "Τι κερδίζουμε συγκρίνοντας την προβολή στο Time Theater με τις σκιές;",
+      "options": [
+        "Εξετάζουμε πώς η εικόνα μπορεί, ανάλογα με το πλαίσιο, να συντηρεί την πλάνη ή να αμφισβητεί παγιωμένες πεποιθήσεις.",
+        "Αποδεικνύουμε ότι κάθε εικόνα οδηγεί στη γνώση.",
+        "Ταυτίζουμε την αυτογνωσία του Loki με τη γνώση του Αγαθού."
+      ],
+      "answer": "Εξετάζουμε πώς η εικόνα μπορεί, ανάλογα με το πλαίσιο, να συντηρεί την πλάνη ή να αμφισβητεί παγιωμένες πεποιθήσεις.",
+      "feedback": "515c και S01E01: η αντιστροφή της λειτουργίας της εικόνας είναι διδακτικά γόνιμη.",
+      "source": "515c–d; Loki S01E01 (comparative)",
+      "review": "Comparative interpretation; no proof of direct reception; use supplied description rather than requiring access to the episode."
+    }
+  ],
+  "passages": [
+    {
+      "q": "ἐν δεσμοῖς καὶ τὰ σκέλη καὶ τοὺς αὐχένας",
+      "ref": "514a",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "τὰς τῶν σκευαστῶν σκιάς",
+      "ref": "515c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "καόμενον ὄπισθεν αὐτῶν",
+      "ref": "514b",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "τειχίον παρῳκοδομημένον",
+      "ref": "514b",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "σκεύη τε παντοδαπὰ ὑπερέχοντα τοῦ τειχίου",
+      "ref": "514c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "ἠχὼ τὸ δεσμωτήριον ἐκ τοῦ καταντικρὺ ἔχοι",
+      "ref": "515b",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "περιάγειν τὸν αὐχένα",
+      "ref": "515c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=88&text_id=111"
+    },
+    {
+      "q": "διὰ τραχείας τῆς ἀναβάσεως καὶ ἀνάντους",
+      "ref": "515e",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "εἰς τὸ τοῦ ἡλίου φῶς",
+      "ref": "515e",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "ἐν τοῖς ὕδασι",
+      "ref": "516a",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "αὐτὸν καθ᾽ αὑτὸν ἐν τῇ αὑτοῦ χώρᾳ",
+      "ref": "516b",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "σὺν ὅλῃ τῇ ψυχῇ",
+      "ref": "518c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=90&text_id=111"
+    },
+    {
+      "q": "καταβατέον οὖν ἐν μέρει ἑκάστῳ",
+      "ref": "520c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=91&text_id=111"
+    },
+    {
+      "q": "τοὺς δὲ ἐλεεῖν",
+      "ref": "516c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "ἡ τοῦ ἀγαθοῦ ἰδέα",
+      "ref": "517b–c",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=89&text_id=111"
+    },
+    {
+      "q": "τέχνη ἂν εἴη, τῆς περιαγωγῆς",
+      "ref": "518d",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=90&text_id=111"
+    },
+    {
+      "q": "πειθοῖ τε καὶ ἀνάγκῃ",
+      "ref": "519e",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=91&text_id=111"
+    },
+    {
+      "q": "μὴ ἐραστὰς τοῦ ἄρχειν",
+      "ref": "521b",
+      "source": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=92&text_id=111"
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "a-1",
+      "title": "1. Ανασύνθεση χώρου (514a–515a)",
+      "prompt": "Περιέγραψε τη διάταξη των δεσμωτών, του τοιχίου, των ομοιωμάτων, της φωτιάς και του τοίχου των σκιών. Χρησιμοποίησε δύο σύντομα χωρία του πρωτοτύπου.",
+      "guidance": "Σταθερός προσανατολισμός των δεσμωτών προς τον τοίχο· φωτιά πίσω και ψηλότερα, δρόμος και τοιχίο μεταξύ φωτιάς και δεσμωτών· ομοιώματα πάνω από το τοιχίο. Δεκτές διαφορετικές ακριβείς παραπομπές, εφόσον τεκμηριώνουν τη διάταξη.",
+      "source": "514a–515a",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "a-2",
+      "title": "2. Πείραμα με τη φωτιά (514b–515c)",
+      "prompt": "Στο στάδιο 3 ενεργοποίησε τις ακτίνες και σύγκρινε τη σκηνή με αναμμένη και σβηστή φωτιά. Κατέγραψε τι αλλάζει και εξήγησε γιατί.",
+      "guidance": "Η γεωμετρική προβολή των σκιών εξαρτάται από τη φωτεινή πηγή και τα παρεμβαλλόμενα ομοιώματα. Η προσομοίωση είναι σχηματική· δεν αναπαράγει πλήρη φυσική του φωτός.",
+      "source": "514b–515c",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "a-3",
+      "title": "3. Όραση και ακρόαση (515b–c)",
+      "prompt": "Γιατί οι δεσμώτες θα απέδιδαν τον ήχο στις σκιές; Διάκρινε τη ρητή περιγραφή από την υποθετική περίπτωση της ηχούς.",
+      "guidance": "Ο Σωκράτης εισάγει την ηχώ υποθετικά. Οι δεσμώτες συνδέουν τη φωνή με τη διερχόμενη σκιά επειδή δεν βλέπουν τον φορέα της. Αξιολογείται η διάκριση ανάμεσα στην υπόθεση του κειμένου και στο ακουστικό πείραμα.",
+      "source": "515b–c",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "a-4",
+      "title": "4. Όρια αναπαράστασης",
+      "prompt": "Εντόπισε ένα στοιχείο που προσδιορίζεται ρητά στο πρωτότυπο και ένα χαρακτηριστικό του μοντέλου που αποτελεί σχεδιαστική επιλογή. Αιτιολόγησε τη διάκριση.",
+      "guidance": "Π.χ. το τοιχίο αναφέρεται ρητά· οι ακριβείς διαστάσεις, τα χρώματα ή η μορφή του εδάφους αποτελούν σχεδιαστικές επιλογές. Αξιολογείται η τεκμηρίωση και όχι η επιλογή συγκεκριμένου παραδείγματος.",
+      "source": "514a–515a; model limits",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "b-1",
+      "title": "1. Η στροφή (515c–d)",
+      "prompt": "Σύγκρινε τα στάδια 1 και 2. Εξήγησε τη σχέση της μεταβολής του βλέμματος με τον πόνο και την απορία του απελευθερωμένου δεσμώτη.",
+      "guidance": "Η αλλαγή της οπτικής δεν συνεπάγεται άμεση γνώση. Η προηγούμενη συνήθεια δυσχεραίνει την αναγνώριση των αντικειμένων. Συσχέτιση με το χωρίο 515c–d.",
+      "source": "515c–d",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "b-2",
+      "title": "2. Βαθμίδες θέασης (516a–b)",
+      "prompt": "Ανασύνθεσε τη σειρά των βαθμίδων του εργαστηρίου όρασης και εξήγησε γιατί ο ήλιος εμφανίζεται τελευταίος.",
+      "guidance": "Σκιές, αντανακλάσεις στο νερό, ίδια τα αντικείμενα, ουράνια σώματα τη νύχτα, ήλιος. Η διαδοχή δηλώνει σταδιακή εξοικείωση και όχι στιγμιαία μετάβαση.",
+      "source": "516a–b",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "b-3",
+      "title": "3. Η παιδεία (518b–d)",
+      "prompt": "Με βάση το χωρίο «σὺν ὅλῃ τῇ ψυχῇ» (518c), εξήγησε σε 60–80 λέξεις γιατί η παιδεία συνδέεται με την περιαγωγή.",
+      "guidance": "Ανακατεύθυνση της ήδη υπάρχουσας γνωστικής δύναμης ολόκληρης της ψυχής προς το ον και το Αγαθό. Ζητείται ερμηνεία του χωρίου, όχι απλή επανάληψη της λέξης περιαγωγή.",
+      "source": "518b–d",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "b-4",
+      "title": "4. Αναλογία και όρια (517b–c)",
+      "prompt": "Διάκρινε τον αισθητό ήλιο της αφήγησης από την Ιδέα του Αγαθού. Τι μπορεί και τι δεν μπορεί να δείξει η τρισδιάστατη σκηνή;",
+      "guidance": "Ο ήλιος λειτουργεί αναλογικά προς το Αγαθό. Το μοντέλο δείχνει ένα αισθητό στοιχείο και μια χωρική μετάβαση, όχι την ίδια τη νοητή πραγματικότητα.",
+      "source": "517b–c",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "c-1",
+      "title": "1. Ταυτότητα τεκμηρίων",
+      "prompt": "Επίλεξε δύο εκθέματα. Κατέγραψε για καθένα τίτλο, δημιουργό, χρονολογία, μέσο, ίδρυμα ή επίσημη πηγή και αριθμό ευρετηρίου, εφόσον παρέχεται.",
+      "guidance": "Ελέγχεται η ακρίβεια ως προς τις επίσημες καταχωρίσεις. Δεν απαιτείται αριθμός ευρετηρίου για τεκμήρια χωρίς τέτοιο πεδίο.",
+      "source": "catalogue metadata",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "c-2",
+      "title": "2. Οπτική παρατήρηση",
+      "prompt": "Μελέτησε τις εικόνες ή, για πηγοκεντρικές καταχωρίσεις, το υλικό στην επίσημη πηγή. Περιέγραψε δύο συγκεκριμένα στοιχεία κάθε έργου και σύνδεσέ τα με χωρία της Πολιτείας. Δήλωσε αν δεν είναι διαθέσιμη η εικόνα.",
+      "guidance": "Γίνονται δεκτές διαφορετικές τεκμηριωμένες παρατηρήσεις· η μη διαθεσιμότητα εικόνας δηλώνεται και δεν υποκαθίσταται από εικασίες.",
+      "source": "catalogue images; explicit source-only alternative",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "c-3",
+      "title": "3. Ιστορική σχέση και αναλογία",
+      "prompt": "Αξιολόγησε τη βάση τεκμηρίωσης της σχέσης κάθε έργου με τον Πλάτωνα. Ποια ομοιότητα και ποια απόκλιση εντοπίζεις;",
+      "guidance": "Διάκριση ρητής αναφοράς (τίτλος, επιγραφή, διάλογος ή άλλη καταγεγραμμένη αναφορά) από επιμελητική αναλογία. Η μορφολογική ομοιότητα δεν αρκεί για απόδειξη άμεσης επίδρασης.",
+      "source": "reception evidence classification",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "c-4",
+      "title": "4. Επιμελητική λεζάντα",
+      "prompt": "Σύνταξε λεζάντα 80–100 λέξεων για τη συνύπαρξη των δύο τεκμηρίων σε μια έκθεση. Ενσωμάτωσε μία παραπομπή στο πρωτότυπο και την επίσημη πηγή κάθε έργου.",
+      "guidance": "Αξιολογούνται η ακρίβεια, η τεκμηριωμένη σύγκριση, η διάκριση δεδομένων και ερμηνείας, η συνοχή και η καταλληλότητα για μουσειακό κοινό.",
+      "source": "catalogue and primary references",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "d-1",
+      "title": "1. Η υποχρέωση της επιστροφής (519b–520c)",
+      "prompt": "Ποιος επιβάλλει την επιστροφή των φιλοσόφων και προς όφελος ποιου; Τεκμηρίωσε με δύο παραπομπές στο χωρίο.",
+      "guidance": "Ο νόμος της ιδεώδους πολιτείας αποβλέπει στο σύνολο της πόλης (519e–520a), και οι φιλόσοφοι οφείλουν να κατεβαίνουν εκ περιτροπής (520c).",
+      "source": "519b–520c",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "d-2",
+      "title": "2. Η εξουσία (520d–521b)",
+      "prompt": "Γιατί ο κατάλληλος άρχοντας δεν πρέπει να αντιμετωπίζει την εξουσία ως το σημαντικότερο προσωπικό αγαθό;",
+      "guidance": "Η διακυβέρνηση δεν αποτελεί αντικείμενο ιδιοτελούς ανταγωνισμού· ο κατάλληλος άρχοντας διαθέτει καλύτερο βίο από τον πολιτικό βίο της εξουσίας. Απαιτείται σύνδεση με το πρωτότυπο.",
+      "source": "520d–521b",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "d-3",
+      "title": "3. Συγκριτική ανάγνωση",
+      "prompt": "Αν έχεις παρακολουθήσει το τέλος του Loki (S02E06), σύγκρινε την εκούσια ανάληψη ευθύνης του με την υποχρέωση επιστροφής των φιλοσόφων. Διαφορετικά, σύγκρινε την επιστροφή με την απελευθέρωση στο ίδιο το πλατωνικό κείμενο (515c–d).",
+      "guidance": "Στη σειρά η εκούσια ανάληψη ευθύνης οδηγεί σε απομόνωση, ενώ η πλατωνική επιστροφή αφορά κοινή ζωή και πολιτική υποχρέωση. Στην εναλλακτική απάντηση η αναγκαστική απελευθέρωση συγκρίνεται με την υποχρεωτική επιστροφή. Δεν προϋποτίθεται άμεση πλατωνική επίδραση.",
+      "source": "519b–520c; optional Loki or primary-text alternative",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    },
+    {
+      "id": "d-4",
+      "title": "4. Συνθετική ερμηνεία",
+      "prompt": "Σε 100–120 λέξεις ανάπτυξε τη σχέση παιδείας και πολιτικής ευθύνης. Αξιοποίησε τουλάχιστον δύο χωρία των ενοτήτων 8–10.",
+      "guidance": "Αξιολογείται η σύνδεση της μεταστροφής της ψυχής με την υποχρέωση συμμετοχής στην πολιτεία, η ακριβής χρήση χωρίων και η συνεκτικότητα. Δεν επιβάλλεται μία μοναδική διατύπωση.",
+      "source": "514a–521b",
+      "review": "Retain open response; indicative guidance, not exclusive key."
+    }
+  ],
+  "museum": [
+    {
+      "id": "saenredam",
+      "source": "NGA 1983.61.1",
+      "rights": "open",
+      "review": "Public domain confirmed by NGA; exact institutional record"
+    },
+    {
+      "id": "gillray",
+      "source": "MFAH 75.115; Met 393163 (different impression)",
+      "rights": "source",
+      "review": "No image; comparative relation only"
+    },
+    {
+      "id": "oxford",
+      "source": "Rijksmuseum RP-F-2001-7-23-12; Commons",
+      "rights": "open",
+      "review": "CC0 file; explicit catalogue reference"
+    },
+    {
+      "id": "viala1900",
+      "source": "Joconde 05500001644",
+      "rights": "source",
+      "review": "No digital image permission verified"
+    },
+    {
+      "id": "viala1907",
+      "source": "Joconde 05500001622",
+      "rights": "source",
+      "review": "Second impression; no image permission verified"
+    },
+    {
+      "id": "citron",
+      "source": "NGA 2019.109.22",
+      "rights": "source",
+      "review": "Media not downloadable"
+    },
+    {
+      "id": "conformist",
+      "source": "BFI; TCM",
+      "rights": "source",
+      "review": "Explicit allegory; no clips"
+    },
+    {
+      "id": "motherwell",
+      "source": "NGA 1999.1.1",
+      "rights": "source",
+      "review": "Media not downloadable"
+    },
+    {
+      "id": "kelley",
+      "source": "MoMA 387.1999; MACBA",
+      "rights": "source",
+      "review": "Copyright; no image"
+    },
+    {
+      "id": "matrix",
+      "source": "AFI 61230",
+      "rights": "source",
+      "review": "Comparative; no clips"
+    },
+    {
+      "id": "loki",
+      "source": "Disney+ press media kit",
+      "rights": "source",
+      "review": "Comparative; no clips; episode-level direct verification not complete"
+    }
+  ]
+}
